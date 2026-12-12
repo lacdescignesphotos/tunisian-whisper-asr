@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+whisper-tunisian-lora/
+whisper-tunisian-final/
+*.wav
+*.mp3
