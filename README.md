@@ -15,7 +15,7 @@ Adaptation du modèle **OpenAI Whisper-Medium (768M paramètres)** à la reconna
 
 ## Installation et Utilisation
 ```bash
-git clone https://github.com
+git clone https://github.com/lacdescignesphotos/tunisian-whisper-asr.git
 cd tunisian-whisper-asr
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
@@ -30,3 +30,7 @@ python3 inference.py chemin/vers/audio.wav
 ```bash
 python3 app.py
 ```
+
+## Modèle Entraîné (Hugging Face)
+Les poids de l'adaptateur LoRA sont hébergés sur Hugging Face :
+- **Dépôt modèle :** [https://huggingface.co/lacdescignes/whisper-medium-tunisian-lora](https://huggingface.co/lacdescignes/whisper-medium-tunisian-lora)
